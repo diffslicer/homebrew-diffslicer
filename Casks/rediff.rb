@@ -12,8 +12,8 @@ cask "rediff" do
   arch arm: "arm64", intel: "x86_64"
 
   version "0.1.3"
-  sha256 arm:   "817177c29db39d258ce45df101bd361ab66922b67b503d001c7445b1917d66c0",
-         intel: "ff08fbe4a08d82cdc450318d9323f2619bfcf14a7b01aa974ac00c6ee210f869"
+  sha256 arm:   "70097413b760026394636f71727da06aef70c5dcfa2e55a109109c13f9c52952",
+         intel: "cd9180d622720059a5705447de38beb561cd57d6aa49fabadc707809877d9854"
 
   url "https://github.com/s3rius/rediff/releases/download/#{version}/rediff-desktop-#{version}-#{arch}-apple-darwin.zip",
       verified: "github.com/s3rius/rediff/"
