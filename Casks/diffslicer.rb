@@ -11,9 +11,9 @@
 cask "diffslicer" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "0.1.4"
-  sha256 arm:   "b31caffc8c7fd6944a9517d6180412159c6481832a45dc3054cc56c4cc487410",
-         intel: "26c1476adf466a147d56cc70ea7ff3d43a220b5ddd9ebfb0365e368687326125"
+  version "0.1.5"
+  sha256 arm:   "75844fc9dfc79c82b3e2de201280299da6f07613c21a2c8a7ca0ccca367dcbfb",
+         intel: "c74e851e161baccbb59eeac5c0d96a3531c4ccd725e8e1082189338f0cc0f106"
 
   url "https://github.com/diffslicer/diffslicer/releases/download/#{version}/diffslicer-desktop-#{version}-#{arch}-apple-darwin.zip",
       verified: "github.com/diffslicer/diffslicer/"
